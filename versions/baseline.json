@@ -1,0 +1,5 @@
+{
+  "default": {
+    "mv-core": { "baseline": "1.4.3", "port-version": 0 }
+  }
+}

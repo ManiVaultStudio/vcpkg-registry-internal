@@ -1,0 +1,16 @@
+{
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/ManiVaultStudio/vcpkg-registry-internal",
+      "baseline": "@MV_REGISTRY_INTERNAL_BASELINE@",
+      "packages": ["mv-core"]
+    },
+    {
+      "kind": "git",
+      "repository": "https://github.com/ManiVaultStudio/vcpkg-registry-external",
+      "baseline": "@MV_REGISTRY_EXTERNAL_BASELINE@",
+      "packages": ["biovault-bfloat16", "hdilib", "kompute", "qt", "vtk"]
+    }
+  ]
+}

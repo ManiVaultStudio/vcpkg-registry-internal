@@ -1,0 +1,13 @@
+{
+  "name": "registry-tester",
+  "version": "0.0.1",
+  "dependencies": [
+    {
+      "name": "mv-core"
+    },
+    {
+      "name": "qt",
+      "features": ["target-desktop", "webengine", "webchannel", "positioning", "imageformats", "qt5compat", "opengl-desktop"]
+    }
+  ]
+}
